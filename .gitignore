@@ -9,7 +9,7 @@ lerna-debug.log*
 
 node_modules
 .DS_Store
-dist
+# dist  # 注释掉以支持 GitHub Pages 部署
 dist-ssr
 coverage
 *.local
