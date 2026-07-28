@@ -3,15 +3,35 @@
     <div class="container nav-container">
       <RouterLink to="/" class="logo">
         <span class="logo-icon">🐱</span>
-        <span class="logo-text">橘猫剪藏</span>
+        <span class="logo-text">{{ $t('nav.home') === 'Home' ? 'Orange Cat' : '橘猫剪藏' }}</span>
       </RouterLink>
       
       <div class="nav-links" :class="{ active: mobileMenuOpen }">
-        <RouterLink to="/" class="nav-link">首页</RouterLink>
-        <RouterLink to="/privacy" class="nav-link">隐私政策</RouterLink>
-        <RouterLink to="/terms" class="nav-link">使用条款</RouterLink>
+        <RouterLink to="/" class="nav-link">{{ $t('nav.home') }}</RouterLink>
+        <RouterLink to="/privacy" class="nav-link">{{ $t('nav.privacy') }}</RouterLink>
+        <RouterLink to="/terms" class="nav-link">{{ $t('nav.terms') }}</RouterLink>
+        
+        <!-- 语言切换器 -->
+        <div class="lang-switcher">
+          <button 
+            class="lang-btn" 
+            :class="{ active: currentLocale === 'zh' }"
+            @click="switchLocale('zh')"
+          >
+            中
+          </button>
+          <span class="lang-divider">/</span>
+          <button 
+            class="lang-btn" 
+            :class="{ active: currentLocale === 'en' }"
+            @click="switchLocale('en')"
+          >
+            EN
+          </button>
+        </div>
+        
         <a href="#download" class="btn btn-primary nav-btn" @click.prevent="scrollToDownload">
-          免费下载
+          {{ $t('nav.download') }}
         </a>
       </div>
       
@@ -25,9 +45,20 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
+import { ref, computed } from 'vue'
+import { useI18n } from 'vue-i18n'
 
 const mobileMenuOpen = ref(false)
+const { locale } = useI18n()
+
+const currentLocale = computed(() => locale.value)
+
+const switchLocale = (lang: 'zh' | 'en') => {
+  locale.value = lang
+  localStorage.setItem('locale', lang)
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en'
+  mobileMenuOpen.value = false
+}
 
 const scrollToDownload = () => {
   const element = document.getElementById('download')
@@ -95,6 +126,43 @@ const scrollToDownload = () => {
 .nav-btn {
   padding: 10px 20px;
   font-size: 14px;
+}
+
+/* 语言切换器 */
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border: 1px solid #e5e5e5;
+  border-radius: 20px;
+  background: white;
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray);
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 12px;
+  transition: all 0.2s;
+}
+
+.lang-btn:hover {
+  color: var(--primary);
+}
+
+.lang-btn.active {
+  color: white;
+  background: var(--primary);
+}
+
+.lang-divider {
+  color: #e5e5e5;
+  font-size: 12px;
 }
 
 .mobile-menu-btn {

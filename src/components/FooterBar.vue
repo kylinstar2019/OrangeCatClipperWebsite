@@ -5,37 +5,37 @@
         <div class="footer-brand">
           <div class="logo">
             <span class="logo-icon">🐱</span>
-            <span class="logo-text">橘猫剪藏</span>
+            <span class="logo-text">{{ $t('nav.home') === 'Home' ? 'Orange Cat' : '橘猫剪藏' }}</span>
           </div>
           <p class="footer-desc">
-            高效的知识管理浏览器插件，让网页剪藏更简单。
+            {{ $t('footer.desc') }}
           </p>
         </div>
         
         <div class="footer-links">
           <div class="footer-col">
-            <h4>产品</h4>
-            <a href="#features">功能介绍</a>
-            <a href="#download">下载安装</a>
-            <a href="#roadmap">产品路线图</a>
+            <h4>{{ $t('footer.product') }}</h4>
+            <a href="#features">{{ $t('footer.productF') }}</a>
+            <a href="#download">{{ $t('footer.productD') }}</a>
+            <a href="#roadmap">{{ $t('footer.productR') }}</a>
           </div>
           <div class="footer-col">
-            <h4>支持</h4>
-            <RouterLink to="/privacy">隐私政策</RouterLink>
-            <RouterLink to="/terms">使用条款</RouterLink>
-            <a href="https://www.yuque.com/yuque/yuque-browser-extension/welcome" target="_blank">帮助文档</a>
+            <h4>{{ $t('footer.support') }}</h4>
+            <RouterLink to="/privacy">{{ $t('footer.supportP') }}</RouterLink>
+            <RouterLink to="/terms">{{ $t('footer.supportT') }}</RouterLink>
+            <a href="https://www.yuque.com/yuque/yuque-browser-extension/welcome" target="_blank">{{ $t('footer.supportH') }}</a>
           </div>
           <div class="footer-col">
-            <h4>联系</h4>
-            <a href="https://www.yuque.com/feedbacks/new" target="_blank">问题反馈</a>
-            <a href="mailto:support@yuque.com">联系我们</a>
+            <h4>{{ $t('footer.contact') }}</h4>
+            <a href="https://www.yuque.com/feedbacks/new" target="_blank">{{ $t('footer.contactF') }}</a>
+            <a href="mailto:support@yuque.com">{{ $t('footer.contactE') }}</a>
           </div>
         </div>
       </div>
       
       <div class="footer-bottom">
-        <p>© 2026 橘猫剪藏. 保留所有权利.</p>
-        <p class="footer-powered">基于语雀开放能力构建</p>
+        <p>{{ $t('footer.copyright') }}</p>
+        <p class="footer-powered">{{ $t('footer.powered') }}</p>
       </div>
     </div>
   </footer>

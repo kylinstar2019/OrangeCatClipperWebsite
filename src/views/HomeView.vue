@@ -4,36 +4,34 @@
     <section class="hero">
       <div class="container">
         <div class="hero-content">
-          <div class="hero-badge">🎉 完全免费使用</div>
+          <div class="hero-badge">{{ $t('hero.badge') }}</div>
           <h1 class="hero-title">
-            让网页剪藏<br>
-            <span class="highlight">像呼吸一样自然</span>
+            {{ $t('hero.title') }}<br>
+            <span class="highlight">{{ $t('hero.titleHighlight') }}</span>
           </h1>
           <p class="hero-desc">
-            橘猫剪藏是一款面向「内容收藏 + 知识管理」场景的浏览器插件。<br>
-            从任意网页把文本、图片、整页内容高效沉淀到语雀知识库。
+            {{ $t('hero.desc') }}
           </p>
           <div class="hero-actions">
             <a href="#download" class="btn btn-primary hero-btn" @click.prevent="scrollToDownload">
-              <span>🚀</span>
-              免费下载安装
+              {{ $t('hero.download') }}
             </a>
             <a href="#features" class="btn btn-secondary hero-btn" @click.prevent="scrollToFeatures">
-              了解更多
+              {{ $t('hero.learnMore') }}
             </a>
           </div>
           <div class="hero-stats">
             <div class="stat-item">
-              <span class="stat-num">1秒</span>
-              <span class="stat-label">完成剪藏</span>
+              <span class="stat-num">{{ $t('hero.stat1Num') }}</span>
+              <span class="stat-label">{{ $t('hero.stat1Label') }}</span>
             </div>
             <div class="stat-item">
-              <span class="stat-num">0门槛</span>
-              <span class="stat-label">未登录可用</span>
+              <span class="stat-num">{{ $t('hero.stat2Num') }}</span>
+              <span class="stat-label">{{ $t('hero.stat2Label') }}</span>
             </div>
             <div class="stat-item">
-              <span class="stat-num">免费</span>
-              <span class="stat-label">永久使用</span>
+              <span class="stat-num">{{ $t('hero.stat3Num') }}</span>
+              <span class="stat-label">{{ $t('hero.stat3Label') }}</span>
             </div>
           </div>
         </div>
@@ -46,9 +44,9 @@
             </div>
             <div class="mockup-content">
               <div class="mockup-sidebar">
-                <div class="sidebar-title">🐱 橘猫剪藏</div>
+                <div class="sidebar-title">{{ $t('hero.mockupTitle') }}</div>
                 <div class="sidebar-editor">
-                  <div class="editor-placeholder">剪藏内容自动保存到这里...</div>
+                  <div class="editor-placeholder">{{ $t('hero.mockupPlaceholder') }}</div>
                   <div class="editor-line"></div>
                   <div class="editor-line short"></div>
                   <div class="editor-image"></div>
@@ -63,46 +61,46 @@
     <!-- Features Section -->
     <section id="features" class="features">
       <div class="container">
-        <h2 class="section-title">核心功能</h2>
+        <h2 class="section-title">{{ $t('features.title') }}</h2>
         <p class="section-subtitle">
-          橘猫剪藏帮你解决三件事：剪藏、整理、沉淀
+          {{ $t('features.subtitle') }}
         </p>
         
         <div class="features-grid">
           <div class="feature-card">
             <div class="feature-icon">✂️</div>
-            <h3>选取剪藏</h3>
-            <p>网页上框选任意区域，自动识别内容并送入侧边栏编辑器，自动剔除广告、导航，保留正文、图片、代码块</p>
+            <h3>{{ $t('features.f1Title') }}</h3>
+            <p>{{ $t('features.f1Desc') }}</p>
           </div>
           
           <div class="feature-card">
             <div class="feature-icon">📄</div>
-            <h3>全文剪藏</h3>
-            <p>一键把整个网页的正文清洗后以 Markdown 格式送入编辑器，基于 Readability 风格的内容提取</p>
+            <h3>{{ $t('features.f2Title') }}</h3>
+            <p>{{ $t('features.f2Desc') }}</p>
           </div>
           
           <div class="feature-card">
             <div class="feature-icon">🔍</div>
-            <h3>OCR 识别</h3>
-            <p>截图任意区域，识别其中的中英文文字，结果直接送入编辑器，支持扫描件、PDF 图片段</p>
+            <h3>{{ $t('features.f3Title') }}</h3>
+            <p>{{ $t('features.f3Desc') }}</p>
           </div>
           
           <div class="feature-card">
             <div class="feature-icon">✨</div>
-            <h3>划词工具栏</h3>
-            <p>在任意网页划取文字，弹出迷你工具栏，支持剪藏和翻译，可自定义触发修饰键</p>
+            <h3>{{ $t('features.f4Title') }}</h3>
+            <p>{{ $t('features.f4Desc') }}</p>
           </div>
           
           <div class="feature-card">
             <div class="feature-icon">💾</div>
-            <h3>本地保存</h3>
-            <p>未登录也能用，支持保存为 MD / HTML / PDF 格式到本地，零门槛上手</p>
+            <h3>{{ $t('features.f5Title') }}</h3>
+            <p>{{ $t('features.f5Desc') }}</p>
           </div>
           
           <div class="feature-card">
             <div class="feature-icon">🏷️</div>
-            <h3>标签管理</h3>
-            <p>在侧边栏里就地编辑、加标题、加标签、写小记，整理你的知识库</p>
+            <h3>{{ $t('features.f6Title') }}</h3>
+            <p>{{ $t('features.f6Desc') }}</p>
           </div>
         </div>
       </div>
@@ -111,17 +109,17 @@
     <!-- How It Works -->
     <section class="how-it-works">
       <div class="container">
-        <h2 class="section-title">使用流程</h2>
+        <h2 class="section-title">{{ $t('steps.title') }}</h2>
         <p class="section-subtitle">
-          三步完成剪藏，简单高效
+          {{ $t('steps.subtitle') }}
         </p>
         
         <div class="steps">
           <div class="step">
             <div class="step-num">1</div>
             <div class="step-content">
-              <h3>浏览网页</h3>
-              <p>在任意网页发现想要收藏的内容</p>
+              <h3>{{ $t('steps.s1Title') }}</h3>
+              <p>{{ $t('steps.s1Desc') }}</p>
             </div>
           </div>
           
@@ -130,8 +128,8 @@
           <div class="step">
             <div class="step-num">2</div>
             <div class="step-content">
-              <h3>触发剪藏</h3>
-              <p>点击工具栏图标或划取文字，选择剪藏方式</p>
+              <h3>{{ $t('steps.s2Title') }}</h3>
+              <p>{{ $t('steps.s2Desc') }}</p>
             </div>
           </div>
           
@@ -140,8 +138,8 @@
           <div class="step">
             <div class="step-num">3</div>
             <div class="step-content">
-              <h3>保存整理</h3>
-              <p>侧边栏自动展开，编辑后保存到语雀或本地</p>
+              <h3>{{ $t('steps.s3Title') }}</h3>
+              <p>{{ $t('steps.s3Desc') }}</p>
             </div>
           </div>
         </div>
@@ -151,42 +149,42 @@
     <!-- Download Section -->
     <section id="download" class="download">
       <div class="container">
-        <h2 class="section-title">立即下载</h2>
+        <h2 class="section-title">{{ $t('download.title') }}</h2>
         <p class="section-subtitle">
-          支持 Chrome / Edge / 其他 Chromium 内核浏览器
+          {{ $t('download.subtitle') }}
         </p>
         
         <div class="download-cards">
           <div class="download-card">
             <div class="browser-icon">🌐</div>
-            <h3>Chrome 商店</h3>
-            <p>推荐方式，自动更新</p>
+            <h3>{{ $t('download.chrome') }}</h3>
+            <p>{{ $t('download.chromeDesc') }}</p>
             <a href="#" class="btn btn-primary" @click.prevent="showComingSoon">
-              前往安装
+              {{ $t('download.chromeBtn') }}
             </a>
           </div>
           
           <div class="download-card">
             <div class="browser-icon">🔵</div>
-            <h3>Edge 商店</h3>
-            <p>微软官方认证</p>
+            <h3>{{ $t('download.edge') }}</h3>
+            <p>{{ $t('download.edgeDesc') }}</p>
             <a href="#" class="btn btn-primary" @click.prevent="showComingSoon">
-              前往安装
+              {{ $t('download.edgeBtn') }}
             </a>
           </div>
           
           <div class="download-card">
             <div class="browser-icon">📦</div>
-            <h3>离线安装包</h3>
-            <p>手动安装，适合开发版</p>
+            <h3>{{ $t('download.offline') }}</h3>
+            <p>{{ $t('download.offlineDesc') }}</p>
             <a href="https://github.com/kylinstar2019/OrangeCatClipperWebsite/releases" target="_blank" class="btn btn-secondary">
-              GitHub 下载
+              {{ $t('download.offlineBtn') }}
             </a>
           </div>
         </div>
         
         <div class="version-info">
-          <p>当前版本：<strong>v0.5.9</strong> | 更新日期：2026-07-28</p>
+          <p>{{ $t('download.version') }}：<strong>v0.5.9</strong> | {{ $t('download.versionDate') }}：2026-07-28</p>
         </div>
       </div>
     </section>
@@ -194,55 +192,54 @@
     <!-- Roadmap Section -->
     <section id="roadmap" class="roadmap">
       <div class="container">
-        <h2 class="section-title">产品路线图</h2>
+        <h2 class="section-title">{{ $t('roadmap.title') }}</h2>
         <p class="section-subtitle">
-          免费功能持续完善，AI 改写功能即将推出
+          {{ $t('roadmap.subtitle') }}
         </p>
         
         <div class="roadmap-timeline">
           <div class="roadmap-item completed">
             <div class="roadmap-marker">✓</div>
             <div class="roadmap-content">
-              <h3>基础剪藏功能</h3>
-              <p>选取剪藏、全文剪藏、OCR 识别、划词工具栏</p>
-              <span class="roadmap-status">已完成</span>
+              <h3>{{ $t('roadmap.r1Title') }}</h3>
+              <p>{{ $t('roadmap.r1Desc') }}</p>
+              <span class="roadmap-status">{{ $t('roadmap.r1Status') }}</span>
             </div>
           </div>
           
           <div class="roadmap-item completed">
             <div class="roadmap-marker">✓</div>
             <div class="roadmap-content">
-              <h3>本地保存</h3>
-              <p>未登录模式下支持 MD / HTML / PDF 格式导出</p>
-              <span class="roadmap-status">已完成</span>
+              <h3>{{ $t('roadmap.r2Title') }}</h3>
+              <p>{{ $t('roadmap.r2Desc') }}</p>
+              <span class="roadmap-status">{{ $t('roadmap.r2Status') }}</span>
             </div>
           </div>
           
           <div class="roadmap-item current">
             <div class="roadmap-marker">●</div>
             <div class="roadmap-content">
-              <h3>商店上架</h3>
-              <p>Chrome Web Store 和 Edge Add-ons 正式上架</p>
-              <span class="roadmap-status current">进行中</span>
+              <h3>{{ $t('roadmap.r3Title') }}</h3>
+              <p>{{ $t('roadmap.r3Desc') }}</p>
+              <span class="roadmap-status current">{{ $t('roadmap.r3Status') }}</span>
             </div>
           </div>
           
           <div class="roadmap-item">
             <div class="roadmap-marker">○</div>
             <div class="roadmap-content">
-              <h3>AI 智能改写</h3>
-              <p>基于大模型的内容改写、摘要生成、知识图谱</p>
-              <span class="roadmap-status">规划中（付费功能）</span>
+              <h3>{{ $t('roadmap.r4Title') }}</h3>
+              <p>{{ $t('roadmap.r4Desc') }}</p>
+              <span class="roadmap-status">{{ $t('roadmap.r4Status') }}</span>
             </div>
           </div>
         </div>
         
         <div class="pricing-notice">
           <div class="notice-content">
-            <h4>💡 关于收费计划</h4>
+            <h4>{{ $t('roadmap.pricingTitle') }}</h4>
             <p>
-              目前所有功能<strong>完全免费</strong>。未来仅 AI 改写等高级功能会设为付费，
-              基础剪藏功能将永久免费。付费前会提前通知用户。
+              {{ $t('roadmap.pricingDesc') }}<strong>{{ $t('roadmap.pricingDescStrong') }}</strong>{{ $t('roadmap.pricingDescEnd') }}
             </p>
           </div>
         </div>
@@ -252,6 +249,10 @@
 </template>
 
 <script setup lang="ts">
+import { useI18n } from 'vue-i18n'
+
+const { t } = useI18n()
+
 const scrollToDownload = () => {
   document.getElementById('download')?.scrollIntoView({ behavior: 'smooth' })
 }
@@ -261,7 +262,7 @@ const scrollToFeatures = () => {
 }
 
 const showComingSoon = () => {
-  alert('商店审核中，即将上线！请先使用离线安装包。')
+  alert(t('roadmap.comingSoon'))
 }
 </script>
 
